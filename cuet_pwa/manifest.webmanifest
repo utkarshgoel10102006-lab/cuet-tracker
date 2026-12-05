@@ -1,17 +1,40 @@
 {
-  "name": "CUET Tracker",
-  "short_name": "CUET Tracker",
-  "description": "Chapter-wise CUET preparation tracker with streaks, notes and exam countdown",
+  "id": "./",
+  "name": "Butki Prep Tracker",
+  "short_name": "Butki Prep Tracker",
+  "description": "Butki Prep Tracker — Personal CUET academic command centre with syllabus tracking, smart planner, spaced revisions, mock test analytics, and offline PDF library",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f5f6fb",
-  "theme_color": "#5145d3",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#F7F7F4",
+  "theme_color": "#28745B",
+  "categories": ["education", "productivity"],
   "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
-    {"src":"icon-maskable-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},
-    {"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

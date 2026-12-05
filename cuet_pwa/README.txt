@@ -1,22 +1,18 @@
-CUET Tracker v2 - installable PWA
+Butki Prep Tracker - Installable CUET PWA
 
-PUBLISH (free, ~2 minutes)
-Netlify: go to app.netlify.com/drop and drag the whole cuet_pwa folder in. You get an HTTPS link.
-Vercel:  upload the folder as a new project (Framework: Other, no build command).
-Then open the link in Android Chrome > menu > Install app.
+PUBLISH ON VERCEL (free, ~1-2 minutes)
+1. Go to vercel.com (New Project) and upload/import the whole cuet_pwa folder (Framework Preset: Other, no build command needed).
+   Or run: npx vercel --prod inside the cuet_pwa folder.
+2. Open the https://...vercel.app link in Chrome on your phone.
+3. Tap the in-app "Add to Home" / "Install" button (or Chrome menu -> Add to home screen / Install app).
+   The installed app name will appear as "Butki Prep Tracker".
 
-UPDATING LATER
-Re-upload the folder to the same site. The app now checks the network first, so phones pick up the new version on the next open.
-
-WHAT'S NEW IN v2
-- Custom chapters you add are now saved (they vanished on reload before)
-- Import button to restore an Export backup (e.g. on a new phone)
-- Revision counters can go down (-) as well as up (+1)
-- Exam date countdown, daily study streak, "Continue" shortcut
-- Status filters: Not started / In progress / Completed / Weak
-- Per-chapter notes and a Weak-chapter star
-- Phone back button returns from a chapter instead of closing the app
-- Dark mode (follows phone setting), proper maskable icons, safer offline updates
+WHAT WAS FIXED & IMPROVED
+- App name updated to "Butki Prep Tracker" across manifest, title, header, and iOS/Android home screen metadata.
+- Fixed chapter detail interaction bug where "Switch to done", revision "+1 / -", checkboxes, and notes lost focus or did not register.
+- Dedicated full-screen chapter detail view (hides dashboard when inside a chapter, restores scroll position on Back).
+- Improved Chrome Add to Home Screen / PWA support: manifest id, display_override, vercel.json headers for sw.js & manifest.webmanifest, smart offline-first service worker with fast 2.5s navigation timeout, and an install banner + fallback guide.
+- Added student profile switcher modal, custom chapter delete option, offline indicator badge, and full backup export/import (including streak days & exam date).
 
 DATA NOTE
-Progress lives in the browser on that phone. Export regularly. No cross-device sync yet.
+Progress is saved locally in your browser/app storage on that device. Use Export regularly to back up your data.
